@@ -1,3 +1,7 @@
+
+
+
+
 <div align="center">
 
 <picture>
@@ -132,7 +136,7 @@ Entre com uma delas para ver o app já com três meses de uso (setembro a novemb
 | | |
 |---|---|
 | 📊 **Slides do pitch** | [NuBanko — Pitch de Produto (.pptx)](docs/slides/nubanko-pitch.pptx) |
-| 🎬 **Vídeo de demonstração (1 min)** | *em produção: o link entra aqui* |
+| 🎬 **Vídeo de demonstração (1 min)** | https://github.com/user-attachments/assets/32cc9959-60a0-400e-843a-0e59eb04ebac |
 
 ## 📱 Telas
 
